@@ -1,0 +1,284 @@
+body{
+    min-height: 130vh;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    list-style: none;
+    color: #616161;
+    cursor: pointer;
+}
+
+nav ul li:hover {
+    color: #303030;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+    justify-content: flex-end;
+    padding-right: 12rem;
+    padding-top: 2rem;
+}
+
+.logo {
+    position: relative;
+    top: -55px;
+    left: 15rem;
+    width: 15%;
+}
+
+.translate {
+    cursor: pointer;
+}
+
+.firsttext {
+    display: flex;
+    justify-content: center;
+    font-size: 3rem;
+    word-spacing: 5px;
+    /*Font*/
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:400;
+    font-style:normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+.maintext{
+    display: flex;
+    justify-content: center;
+    word-spacing: 6px;
+    padding-top: 2rem;
+    font-size: 1.0625rem;
+    font-weight: 500;
+    /*font*/
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:400;
+    font-style:normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+.firsttextmiddle{
+    position: absolute;
+    top: 16rem;
+}
+.butt{
+    display: flex;
+    justify-content: center;
+}
+.button{
+    position: absolute;
+    top: 18rem;
+    padding: 10px;
+    margin-top:1%;
+    background-color: aqua;
+    cursor: pointer;
+    border: 1px solid;
+    border-radius: 3px;
+}
+.button:hover{
+    background-color: white;
+}
+.downloadultraedit{
+    position: absolute;
+    top: 25rem;
+    left: 18rem;
+    word-spacing: 6px;
+    font-size: 21px;
+    /*Font*/
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:400;
+    font-style:normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+.image{
+    position: absolute;
+    left: -4rem;
+    top: -1rem;
+}
+.download{
+    display: inline-block;
+    border: 1px solid #ccc;
+    background-color: #ebebeb;
+    border-radius: 3px;
+    height: 15vh;
+    width: 16vw;
+    margin: 1rem;
+    padding: 1rem;
+    position: absolute;
+    left: 14rem;
+    top: 30rem;
+
+}
+.eng{
+    display: flex;
+    justify-content: center;
+    margin: 18px;
+    /*Font*/
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight:700;
+    font-style:normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+.d1{
+    border: 1px solid ;
+    position: relative;
+    top: 1rem;
+    padding: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+.d32{
+    background-color: aqua;
+}
+.d64{
+    background-color: #2EFF2E;
+}
+.d32:hover{
+    background-color: aquamarine;
+}
+.d64:hover{
+    background-color: #5CFF5C;
+}
+.download1{
+    display: inline-block;
+    border: 1px solid #ccc;
+    background-color: #ebebeb;
+    border-radius: 3px;
+    height: 15vh;
+    width: 16vw;
+    margin: 1rem;
+    padding: 1rem;
+    position: absolute;
+    left: 33rem;
+    top: 30rem;
+
+}
+.german{
+    position: absolute;
+    top: 2rem;
+    left: 5.6rem;
+    margin: 10px;
+}
+.deu{
+    position: relative;
+    bottom:1rem;
+}
+.download2{
+    display: inline-block;
+    border: 1px solid #ccc;
+    background-color: #ebebeb;
+    border-radius: 3px;
+    height: 15vh;
+    width: 16vw;
+    margin: 1rem;
+    padding: 1rem;
+    position: absolute;
+    left: 51.5rem;
+    top: 30rem;
+}
+.italian{
+    position: absolute;
+    top: 2rem;
+    left: 5.9rem;
+    margin: 10px;
+}
+.download3{
+    display: inline-block;
+    border: 1px solid #ccc;
+    background-color: #ebebeb;
+    border-radius: 3px;
+    height: 15vh;
+    width: 16vw;
+    margin: 1rem;
+    padding: 1rem;
+    position: absolute;
+    left: 14rem;
+    top: 41rem;
+}
+.spanish{
+    position: absolute;
+    top: 2rem;
+    left: 5.5rem;
+    margin: 10px;
+}
+.download4{
+    display: inline-block;
+    border: 1px solid #ccc;
+    background-color: #ebebeb;
+    border-radius: 3px;
+    height: 15vh;
+    width: 16vw;
+    margin: 1rem;
+    padding: 1rem;
+    position: absolute;
+    left: 33rem;
+    top: 41rem;
+}
+.french{
+    position: absolute;
+    top: 2rem;
+    left: 5.7rem;
+    margin: 10px;
+}
+.download5{
+    display: inline-block;
+    border: 1px solid #ccc;
+    background-color: #ebebeb;
+    border-radius: 3px;
+    height: 15vh;
+    width: 16vw;
+    margin: 1rem;
+    padding: 1rem;
+    position: absolute;
+    left: 51.5rem;
+    top: 41rem;
+}
+.japanese{
+    position: absolute;
+    top: 2rem;
+    left: 5.7rem;
+    margin: 10px;
+}
+.link{
+    color: black;
+    text-decoration: none;
+}
+@media (max-width: 600px){
+    nav ul li{
+        display: none;
+    }
+    .logo{
+        position: absolute;
+        top: 1%;
+        left: 2%;
+        height: auto;
+        width: 23vw;
+        
+    }
+    .translate{
+        position: relative;
+        bottom: 0.5rem;
+        left: 12rem;
+    }
+    .firsttext{
+        position: relative;
+        text-align: center;
+        top: 3rem;
+        left: 2rem;
+    }
+    .download{
+        display: flex;
+        flex-direction: column;
+    }
+}
